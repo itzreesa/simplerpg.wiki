@@ -5,7 +5,7 @@ For tests, I will add new branch named ```modtest``` like I did with ```villaget
 However you can manually edit files, to add new spells or other things.  
 How and what? The answer is below that section.
 
-## Files and Editing 
+## Files and Explanation
 There are some files in this repository, here is list of them and explanation! (for main branch)  
 * ```battletest.py```
   - The 'launcher' for this game,  
