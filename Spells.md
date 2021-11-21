@@ -59,5 +59,5 @@
 
 
 -------
-### Technical info
+## Technical info
 * Spells are located in ```lib/libmagic.py```
