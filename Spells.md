@@ -1,7 +1,7 @@
 ## List of in-game spells
 ---------
 
-### Fire Spell:
+### Fire Spell
 | Property | Value |
 | :--- | ---: |
 | hardid | FireSpell |
@@ -13,7 +13,7 @@
 | duration | 1 |
 
 
-### Ice Spell:
+### Ice Spell
 | Property | Value |
 | :--- | ---: |
 | hardid | IceSpell |
@@ -24,7 +24,7 @@
 | value | 8 |
 | duration | 1 |
 
-### Air Spell:
+### Air Spell
 | Property | Value |
 | :--- | ---: |
 | hardid | AirSpell |
@@ -35,7 +35,7 @@
 | value | 6 |
 | duration | 1 |
 
-### Heal Spell:
+### Heal Spell
 | Property | Value |
 | :--- | ---: |
 | hardid | HealSpell |
@@ -46,7 +46,7 @@
 | value | 10 |
 | duration | 1 |
 
-### Curse Spell:
+### Curse Spell
 | Property | Value |
 | :--- | ---: |
 | hardid | CurseSpell |
