@@ -1,8 +1,9 @@
-### Here is list of current in-game spells:  
+### List of in-game spells:  
 * FireSpell  
 * IceSpell  
 * AirSpell  
 * HealSpell  
 * CurseSpell  
 
-#### Spells are located in ```lib/libmagic.py```
+### Technical info: 
+* Spells are located in ```lib/libmagic.py```
