@@ -1,9 +1,7 @@
 ## Modding
-simpleRPG has no modding api or enigne at the moment, it is planned to change in future.  
-For tests, I will add new branch named ```modtest``` like I did with ```villagetest```.
-
-However you can manually edit files, to add new spells or other things.  
-How and what? The answer is below that section.
+simpleRPG ~~has no modding api or enigne at the moment, it is planned to change in future.~~  has a [modloader](https://github.com/reversee-dev/srpg-modloader), and modding it IS REALLY EASY trust me...  
+You can check out official [modrepo](https://github.com/reversee-dev/srpg-modrepo) for reference on how to do stuff.  
+But be careful! modloader is in really early stage of development!
 
 ## Files and Explanation
 There are some files in this repository, here is list of them and explanation! (for main branch)  
